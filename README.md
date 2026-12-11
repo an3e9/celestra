@@ -2,6 +2,8 @@
 
 A static website for a false-ceiling and plastering company. It has no build step and no backend. It works on phones, tablets and desktops.
 
+**Live site:** https://celestra-khaki.vercel.app. Every push to `main` on GitHub redeploys it automatically through Vercel.
+
 ## Run locally
 ```powershell
 python -m http.server 5190
